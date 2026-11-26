@@ -22,7 +22,7 @@
 - Refuse plaintext HTTP to non-loopback hosts unless `MNEMOS_ALLOW_INSECURE_TRANSPORT=1`; see README "Transport security".
 - Validate and allowlist `sync-from` endpoints, pin resolved addresses, and disable redirects and proxy routing for sync requests.
 - Validate local config permissions, restrict local database permissions, and harden API key masking.
-- Update dependencies.
+- Upgrade dependencies to versions that carry the RustSec fixes for the advisories reported by `cargo deny check`, so the advisory check passes with an empty ignore list.
 
 ## [0.2.0] - 2026-05-05
 
